@@ -5,6 +5,7 @@ body { font: 400 9.4pt/1.33 Archivo, Arial, sans-serif; color: #1c262c; backgrou
 main { max-width: 210mm; margin: 0 auto 40px; padding: 13mm 15mm; background: #fff; }
 a { color: #125aa6; text-decoration: none; }
 .bar { max-width: 210mm; margin: 0 auto; padding: 16px 0; display: flex; justify-content: space-between; font-size: 11pt; }
+.bar .get { background: #ff7a1a; color: #1c262c; font-weight: 650; padding: .5em 1em; border-radius: 5px; } .bar { align-items: center; }
 h1 { font-size: 23pt; line-height: 1.1; font-stretch: 118%; font-weight: 720; }
 .head { font-size: 12pt; margin-top: 3px; } .reach { margin-top: 5px; font-size: 8.6pt; } .summary { margin: 9px 0 2px; }
 section { display: grid; grid-template-columns: 27mm 1fr; column-gap: 5mm; margin-top: 7px; padding-top: 6px; border-top: 1px solid #c4ced6; }

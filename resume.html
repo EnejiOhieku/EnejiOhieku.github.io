@@ -12,7 +12,7 @@ permalink: /resume/
 </head>
 <body>
 {% assign r = site.data.resume %}
-<p class="bar"><a href="{{ '/' | relative_url }}">Back to the site</a> <a href="{{ site.resume | relative_url }}" download>Download as PDF</a></p>
+<p class="bar"><a href="{{ '/' | relative_url }}">Back to the site</a> <a class="get" href="{{ site.resume | relative_url }}" download>Download resume (PDF)</a></p>
 <main>
   <header><h1>Ohieku Eneji Peacemaker</h1><p class="head">{{ r.headline }}</p>
     <p class="reach">Lagos, Nigeria. <a href="tel:{{ r.phone | remove: ' ' }}">{{ r.phone }}</a>, <a href="mailto:{{ site.email }}">{{ site.email }}</a>, <a href="https://enejiohieku.github.io">enejiohieku.github.io</a>, <a href="https://github.com/EnejiOhieku">github.com/EnejiOhieku</a>, <a href="https://www.linkedin.com/in/enejiohieku/">linkedin.com/in/enejiohieku</a></p></header>

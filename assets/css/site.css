@@ -24,7 +24,8 @@ button, input, textarea { font: inherit; color: inherit; }
 
 .top { display: flex; align-items: center; justify-content: space-between; gap: 8px 28px; flex-wrap: wrap; padding: 18px var(--edge); max-width: calc(var(--wide) + 2 * var(--edge)); margin: auto; position: relative; z-index: 3; }
 .top-name { font-weight: 720; font-stretch: 116%; font-size: 1.12rem; color: var(--ink); text-decoration: none; }
-.top nav { display: flex; gap: clamp(14px, 2.2vw, 30px); } .top nav a { color: var(--ink); text-decoration: none; padding: 6px 0; } .top nav a:hover { text-decoration: underline; }
+.top nav { margin-left: auto; display: flex; gap: clamp(14px, 2.2vw, 30px); } .top nav a { color: var(--ink); text-decoration: none; padding: 6px 0; } .top nav a:hover { text-decoration: underline; }
+.top-resume { padding: .5em .95em; }
 
 .block { max-width: calc(var(--wide) + 2 * var(--edge)); margin: auto; padding: clamp(52px, 8vw, 116px) var(--edge) 0; }
 .block.tight { padding-top: clamp(20px, 3vw, 36px); padding-bottom: clamp(20px, 3vw, 36px); }
@@ -111,6 +112,7 @@ blockquote { margin: 1.6em 0 .6em; padding-left: 18px; border-left: 4px solid va
   .features { grid-template-columns: minmax(0, 1fr); gap: 34px; } .about img { max-width: 300px; } .robot-viewer .picks { columns: 2; }
 }
 @media (max-width: 620px) {
+  .top nav { order: 3; width: 100%; margin: 0; }
   .moves { width: 100%; } .moves button { flex: 1; padding-inline: .4em; } form { grid-template-columns: minmax(0, 1fr); }
   .robot-viewer .picks { columns: 1; }
 }
