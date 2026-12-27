@@ -46,7 +46,7 @@ board: true
       <p>My work includes the client library that runs on the chip, the USB connection, the tests, and a <a href="{{ '/projects/inverted-pendulum/' | relative_url }}">pendulum that swings itself upright and balances</a>. I built it, and a ros-controls maintainer ran it on their own hardware too.</p>
       <p><a class="more" href="{{ '/projects/zenbedded/' | relative_url }}">What I built for Zenbedded</a></p>
     </div>
-    <img src="{{ '/assets/projects/zenbedded.webp' | relative_url }}" alt="Zenbedded logo" width="700" height="304" loading="lazy">
+    {% include video.html name="pendulum" w="640" h="360" label="The red pendulum rig swinging its rod upright and balancing it" caption="The pendulum I built for Zenbedded, swinging itself upright and balancing." %}
   </div>
 
   {% assign top = site.projects | where: "show", "feature" | sort: "rank" %}

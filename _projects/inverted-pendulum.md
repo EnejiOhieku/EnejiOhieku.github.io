@@ -7,12 +7,13 @@ rank: 5.5
 show: "index"
 stack: ["C++", "Zephyr RTOS", "ESP32-S3", "ros2_control", "Zenbedded", "AS5600 encoder", "Stepper motor", "LQR control"]
 repo: "https://github.com/ros-controls/zenbedded/tree/master/demos/inverted_pendulum"
-link: {"name": "Watch it run", "url": "https://github.com/ros-controls/zenbedded/pull/89"}
-image: "/assets/projects/pendulum.svg"
+image: "/assets/projects/pendulum.webp"
 show_image: false
 redirect_from: ["/projects/rotary_inverted_pendulum/", "/projects/rotary_inverted_pendulum/index/"]
 ---
-A rotary inverted pendulum is a classic test for a control engineer. A motor can only turn an arm sideways, yet it has to swing a loose rod up and keep it standing. I built one as the main demo for [Zenbedded](/projects/zenbedded/), and it runs on the real rig. The videos are in [my pull request](https://github.com/ros-controls/zenbedded/pull/89).
+{% include video.html name="pendulum" w="640" h="360" label="The red pendulum rig swinging its rod upright and balancing it" caption="The real rig: the rod swings up from hanging, then stays balanced." %}
+
+A rotary inverted pendulum is a classic test for a control engineer. A motor can only turn an arm sideways, yet it has to swing a loose rod up and keep it standing. I built one as the main demo for [Zenbedded](/projects/zenbedded/), and it runs on the real rig. There are more videos in [my pull request](https://github.com/ros-controls/zenbedded/pull/89).
 
 > Tested on the hardware, it works great!
 
