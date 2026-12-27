@@ -79,7 +79,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .index { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 34px clamp(18px, 2.4vw, 32px); }
 .index a { display: block; color: inherit; text-decoration: none; }
 .index img, .noimg { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 5px; background: var(--slate); margin-bottom: 12px; } .noimg { display: flex; align-items: center; padding: 0 24px; font-weight: 640; font-size: 1.15rem; line-height: 1.4; color: #fff; }
-.index img[src*="zenbedded"] { object-fit: contain; background: #fff; } .index img[src*="tankbot"], .index img[src*="vitalink"] { object-position: top; }
+.index img[src*="zenbedded"] { object-fit: contain; background: #fff; } .index img[src*="vitalink"] { object-position: top; }
 .index strong { font-weight: 680; font-size: 1.1rem; display: block; margin-bottom: 2px; } .index em { font-style: normal; color: var(--soft); display: block; margin-top: 4px; font-size: .97rem; }
 .page h1 { font-size: clamp(2rem, 4vw, 3.2rem); margin-bottom: .7em; }
 
