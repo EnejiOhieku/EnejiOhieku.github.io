@@ -1,0 +1,20 @@
+---
+layout: base
+---
+<article class="case">
+  <header class="case-head">
+    <p class="case-back"><a href="{{ '/#work' | relative_url }}">All work</a></p>
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{{ page.line }}</p>
+    {% if page.repo or page.link %}<p class="actions">
+      {% if page.link %}<a class="button" href="{{ page.link.url }}">{{ page.link.name }}</a>{% endif %}
+      {% if page.repo %}<a class="button{% if page.link %} quiet{% endif %}" href="{{ page.repo }}">See the code</a>{% endif %}
+    </p>{% endif %}
+  </header>
+  {% if page.video %}<div class="case-media">{% include youtube.html id=page.video title=page.title %}</div>
+  {% elsif page.image and page.show_image != false %}<div class="case-media"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title }}"></div>{% endif %}
+  <div class="prose">
+{{ content }}
+    <p class="built-with"><strong>Built with</strong> {{ page.stack | join: ", " }}</p>
+  </div>
+</article>

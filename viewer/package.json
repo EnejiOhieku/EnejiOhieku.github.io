@@ -1,0 +1,17 @@
+{
+  "name": "tarsus-viewer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/robot.js src/board.js --bundle --splitting --format=esm --minify --target=es2022 --outdir=../assets/js/viewer --chunk-names=chunk-[hash]",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^6.0.0",
+    "@gltf-transform/cli": "^4.5.1",
+    "esbuild": "^0.28.2"
+  }
+}

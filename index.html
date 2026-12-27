@@ -1,10 +1,122 @@
 ---
-layout: wrapper
+layout: base
+robot: true
+board: true
 ---
+<section class="hero" data-robot data-start="hello" data-after="walk" data-models="{{ '/assets/models/tarsus' | relative_url }}">
+  <div class="hero-text">
+    <h1>I build robots from the circuit board up</h1>
+    <p class="lead">I'm Eneji Ohieku, a mechatronics engineering student in Lagos and a core contributor to Zenbedded at <span class="keep">ros-controls</span>. This is Tarsus, my six-legged robot. Drive it, then take it apart.</p>
+    <p class="actions"><a class="button" href="{{ '/projects/tarsus/' | relative_url }}">See how Tarsus works</a> <a class="button quiet" href="{{ site.resume | relative_url }}" download>Download resume</a></p>
+  </div>
+  <div class="canvas" data-canvas data-label="3D model of the Tarsus robot walking. Drag to turn it, use the arrow keys to drive it." style="--still: url('{{ '/assets/images/tarsus-robot.webp' | relative_url }}')"></div>
+  <div class="hero-controls">
+    <p class="part-name" data-part-name data-status>Drag to look around. Point at or tap a part to see what it is.</p>
+    {% include robot-controls.html %}
+  </div>
+</section>
 
-{% include hero.html %}
-{% include spotlight.html %}
-{% include about.html %}
-{% include projects.html %}
-{% include skills.html %}
-{% include contact.html %}
+<section class="block" id="tarsus">
+  <div class="split">
+    <div>
+      <h2>Tarsus, designed down to every screw</h2>
+      <p>Tarsus is my final-year project at Lagos State University of Science and Technology: an 18-joint walking robot meant for inspecting gas pipelines. I took on the whole machine. That means the 3D-printed body, the controller board, the firmware, the ROS 2 packages, a full simulator, a neural network that picks its way over rough ground, and the phone app that drives it.</p>
+      <p>Ask it to find a ball and it explores the room, draws a map as it goes, recognises the ball with its camera and walks up to it.</p>
+      <p class="status"><strong>Where it stands:</strong> the design is complete and all of the software runs in simulation. The board and body have not been built yet, so every figure here is calculated or simulated.</p>
+      <p><a class="more" href="{{ '/projects/tarsus/' | relative_url }}">Read the full story of Tarsus</a></p>
+    </div>
+    {% include video.html name="tarsus-finds-ball" label="Simulated Tarsus robot searching a living room for a ball" caption="Asked to find a ball, then come home. In simulation, at twice the speed." %}
+  </div>
+</section>
+
+<section class="block board-block">
+  <div class="intro">
+    <h2>One board runs all of it</h2>
+    <p>Two processors, a 12 amp servo supply, a battery charger and 18 servo outputs, on a board the size of a playing card. This is the real layout, built from the files that go to the factory.</p>
+  </div>
+  {% include board.html %}
+</section>
+
+<section class="block" id="work">
+  <h2>Other work</h2>
+  <div class="zen">
+    <div>
+      <h3><a href="{{ '/projects/zenbedded/' | relative_url }}">Zenbedded, open source at ros-controls</a></h3>
+      <p>ros2_control is how much of the robotics world talks to its motors. Zenbedded lets a small microcontroller join in directly, with no bridge program in between. I set up its first code in June 2026, and with 31 commits I am its most frequent contributor.</p>
+      <p>My work includes the client library that runs on the chip, the USB connection, the tests, and the demo that swings a pendulum upright and balances it.</p>
+      <p><a class="more" href="{{ '/projects/zenbedded/' | relative_url }}">What I built for Zenbedded</a></p>
+    </div>
+    <img src="{{ '/assets/projects/zenbedded.webp' | relative_url }}" alt="Zenbedded logo" width="700" height="304" loading="lazy">
+  </div>
+
+  {% assign top = site.projects | where: "show", "feature" | sort: "rank" %}
+  <div class="features">
+    {% for p in top %}<a class="feature" href="{{ p.url | relative_url }}">
+      <img src="{{ p.image | relative_url }}" alt="" loading="lazy">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.line }}</p>
+    </a>{% endfor %}
+  </div>
+
+  <div class="index-head">
+    <h3>Everything else</h3>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="robotics" aria-pressed="false">Robots</button>
+      <button type="button" data-filter="embedded" aria-pressed="false">Embedded</button>
+      <button type="button" data-filter="ai" aria-pressed="false">AI and health</button>
+      <button type="button" data-filter="software" aria-pressed="false">Software and games</button>
+    </div>
+  </div>
+  {% assign rest = site.projects | where: "show", "index" | sort: "rank" %}
+  <ul class="index">
+    {% for p in rest %}<li data-area="{{ p.area }}"><a href="{{ p.url | relative_url }}">
+      {% if p.image %}<img src="{{ p.image | relative_url }}" alt="" loading="lazy">{% else %}<span class="noimg" aria-hidden="true">{{ p.mark }}</span>{% endif %}
+      <span><strong>{{ p.title }}</strong> {{ p.line }}</span>
+      <em>{{ p.when }}</em>
+    </a></li>{% endfor %}
+  </ul>
+</section>
+
+<section class="block" id="about">
+  <div class="about">
+    <img src="{{ '/assets/images/eneji-ohieku.webp' | relative_url }}" alt="Eneji Ohieku" width="643" height="762" loading="lazy">
+    <div>
+      <h2>I like problems that cross the lines between fields</h2>
+      <p>A robot that stumbles might have a bug in its gait, a servo that is too weak, or a supply voltage that dips when six motors start at once. I work on the board, the firmware, the control maths and the ROS 2 side, so I can follow a fault to where it really starts.</p>
+      <p>I started in junior school, writing games in Python. C++ textbooks came next, then microcontrollers, and by my first year at university I was building robots. I still solve algorithm problems on <a href="https://open.kattis.com/users/ohieku-eneji">Kattis</a> for fun, and that habit shows up in my firmware.</p>
+      <p>I'm looking for robotics and embedded work where I can own a hard piece of the system and learn from people who have shipped.</p>
+    </div>
+  </div>
+  <div class="facts">
+    <div>
+      <h3>Experience</h3>
+      <dl>
+        {% for e in site.data.resume.experience %}<dt>{{ e.role }}, {{ e.place }}</dt><dd>{{ e.when }}</dd>{% endfor %}
+        {% for e in site.data.resume.education %}<dt>{{ e.what }}, {{ e.place }}</dt><dd>{{ e.when }}</dd>{% endfor %}
+      </dl>
+    </div>
+    <div>
+      <h3>Awards</h3>
+      <dl>{% for a in site.data.resume.awards %}<dt>{{ a.what }}</dt><dd>{{ a.note }}</dd>{% endfor %}</dl>
+    </div>
+    <div>
+      <h3>Tools</h3>
+      <dl>{% for s in site.data.resume.skills %}<dt>{{ s.name }}</dt><dd>{{ s.list }}</dd>{% endfor %}</dl>
+    </div>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div>
+    <h2>Have a robot problem?</h2>
+    <p>Tell me what you're building. I read every message, and email works too: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <p><a class="button quiet" href="{{ site.resume | relative_url }}" download>Download resume</a></p>
+  </div>
+  <form action="https://formspree.io/f/{{ site.formspree }}" method="POST">
+    <label>Your name <input type="text" name="name" autocomplete="name" required></label>
+    <label>Your email <input type="email" name="email" autocomplete="email" required></label>
+    <label class="wide">Message <textarea name="message" rows="5" required></textarea></label>
+    <button class="button" type="submit">Send message</button>
+  </form>
+</section>

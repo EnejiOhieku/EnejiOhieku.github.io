@@ -1,0 +1,60 @@
+# The resume page, its PDF and the About section of the home page all come from this file.
+# After a change, make the PDF again: README.md says how.
+headline: Robotics and embedded systems engineer
+summary: >-
+  Mechatronics engineering student who designs robots end to end: circuit boards, real-time firmware, control and ROS 2.
+  Most frequent contributor to Zenbedded, an official ros-controls project. Winner of two hackathons in 2025.
+experience:
+  - role: Core contributor to Zenbedded
+    place: ros-controls (open source)
+    when: June 2026 to now
+    points:
+      - Made 31 commits, the most of any contributor, to a project that connects Zephyr microcontrollers directly to ros2_control.
+      - Built the on-chip client library, build-time code generation and USB networking, and extended the host-side hardware interface.
+      - Wrote ESP32-S3 firmware and an energy-based swing-up and LQR controller for the inverted pendulum demo.
+  - role: Engineering intern
+    place: Cavista Technologies
+    when: After winning its 2025 hackathon
+    points:
+      - Worked on embedded systems and software engineering projects.
+  - role: Embedded systems engineering intern
+    place: Kadav Home Systems & Engineering, Lekki
+    when: August to October 2025
+    points:
+      - Worked on MIHAS, a home automation system that accepts several kinds of input.
+education:
+  - what: B.Eng. Mechatronics Engineering
+    place: Lagos State University of Science and Technology
+    when: January 2023 to now, expected July 2027
+    note: CGPA 4.73
+projects:
+  - name: Tarsus, 18-joint walking robot (final-year project)
+    url: enejiohieku.github.io/projects/tarsus
+    points:
+      - Designed the full robot in CAD and a 4-layer, 167-part controller board in KiCad with two ESP32-S3s, a 12 A servo supply and battery charging. Design complete, not yet built.
+      - Wrote shared C code for leg kinematics, gaits, balance and safety that runs in both the Zephyr firmware and a MuJoCo simulator.
+      - Trained a walking network that cut speed error on unseen rough ground from 34% to 12% in simulation.
+  - name: Vitalink, remote patient monitoring
+    url: enejiohieku.github.io/projects/vitalink
+    points:
+      - Led the team that won the Cavista hackathon, and built the Django backend. A later version added an ESP32 wearable and won NIGHACK.
+  - name: Heat exchanger controller
+    url: enejiohieku.github.io/projects/heat-exchanger-controller
+    points:
+      - ESP32 controller with PID heating, flow control, latching safety trips and a browser simulator of the whole rig.
+awards:
+  - { what: "First place, Cavista Technologies Hackathon 2025", note: "₦2,000,000 prize, as team lead" }
+  - { what: "First place, CodeFest Nigeria 2025 NIGHACK", note: "For the Vitalink wearable" }
+  - { what: "Fourth place, Cavista Hackathon 2026", note: "For Healix" }
+  - { what: "College Undergraduate Excellence Award", note: "LASUSTECH" }
+  - { what: "Valedictorian", note: "Meritha High School" }
+certifications:
+  - Employability and Digital Skills, Jobs Initiative Lagos, 2024
+  - Data Analytics, CADD Innovation Center, 2024
+skills:
+  - { name: Languages, list: "C, C++, Python, MATLAB, Rust, R, JavaScript, C#, Dart" }
+  - { name: Firmware, list: "Zephyr, FreeRTOS, ESP-IDF, Arduino, ESP32, STM32, RP2040, Raspberry Pi" }
+  - { name: Robotics, list: "ROS 2, ros2_control, Gazebo, MuJoCo, URDF, Zenoh" }
+  - { name: Hardware, list: "KiCad, Fusion 360, EagleCAD, FreeCAD, 3D printing, PCB fabrication" }
+  - { name: Machine learning, list: "PyTorch, TensorFlow, Keras, scikit-learn, OpenCV" }
+  - { name: Everyday tools, list: "Git, Linux, Docker" }

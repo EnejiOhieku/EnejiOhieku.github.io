@@ -1,0 +1,15 @@
+- { kind: mg90s, name: "MG90S servos, hips and knees", count: 12, color: "#1e88e5" }
+- { kind: mg92b, name: "MG92B servos, lifting the legs", count: 6, color: "#8e24aa" }
+- { kind: coxa, name: "Coxa, hip bracket", count: 6, color: "#37474f" }
+- { kind: femur, name: "Femur, upper leg", count: 6, color: "#ff7a1a" }
+- { kind: tibia, name: "Tibia, shin", count: 6, color: "#cfd8dc" }
+- { kind: foot, name: "Foot caps over force sensors", count: 6, color: "#212121" }
+- { kind: joints, name: "Pivot bushes and servo horns", count: 36, color: "#ffc107" }
+- { kind: board, name: "Main board", count: 1, color: "#14523b" }
+- { kind: battery, name: "Two-cell LiPo battery", count: 1, color: "#00695c" }
+- { kind: sensors, name: "Depth sensor and camera", count: 2, color: "#25306e" }
+- { kind: head, name: "Head and camera mount", count: 3, color: "#ff7a1a" }
+- { kind: upper_body, name: "Upper body", count: 1, color: "#ff7a1a" }
+- { kind: lower_body, name: "Lower body and battery door", count: 2, color: "#37474f" }
+- { kind: lid, name: "Lid, held by magnets", count: 1, color: "#37474f" }
+- { kind: antennas, name: "Wi-Fi antennas", count: 2, color: "#1c1c1e" }

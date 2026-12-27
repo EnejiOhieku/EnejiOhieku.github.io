@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign heading = page.title | default: site.title %}
+  {% assign about = page.line | default: page.description | default: site.description | strip_html | strip_newlines %}
+  <title>{% if page.url == "/" %}Eneji Ohieku, robotics and embedded systems{% else %}{{ heading }} | Eneji Ohieku{% endif %}</title>
+  <meta name="description" content="{{ about | escape }}">
+  <meta property="og:title" content="{% if page.url == "/" %}Eneji Ohieku builds robots from the circuit board up{% else %}{{ heading | escape }}{% endif %}">
+  <meta property="og:description" content="{{ about | escape }}">
+  <meta property="og:image" content="{{ '/assets/images/share.jpg' | absolute_url }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#e6ebf0">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/images/icon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/assets/fonts/archivo-latin-wdth-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {% capture v %}{{ site.time | date: '%s' }}{% endcapture %}
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ v }}">
+  {% if page.robot %}<script type="module" src="{{ '/assets/js/viewer/robot.js' | relative_url }}?v={{ v }}"></script>{% endif %}
+  {% if page.board %}<script type="module" src="{{ '/assets/js/viewer/board.js' | relative_url }}?v={{ v }}"></script>{% endif %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ v }}" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="top-name" href="{{ '/' | relative_url }}">Eneji Ohieku</a>
+    <nav aria-label="Main">
+      <a href="{{ '/#tarsus' | relative_url }}">Tarsus</a>
+      <a href="{{ '/#work' | relative_url }}">Work</a>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#contact' | relative_url }}">Contact</a>
+      <a class="top-resume" href="{{ site.resume | relative_url }}" download>Resume</a>
+    </nav>
+  </header>
+  <main id="main">
+{{ content }}
+  </main>
+  <footer class="foot">
+    <p>Eneji Ohieku, Lagos, Nigeria</p>
+    <ul>{% for l in site.links %}<li><a href="{{ l.url }}">{{ l.name }}</a></li>{% endfor %}</ul>
+  </footer>
+</body>
+</html>
