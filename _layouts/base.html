@@ -39,7 +39,7 @@
   </main>
   <footer class="foot">
     <p>Eneji Ohieku, Lagos, Nigeria</p>
-    <ul><li><a href="{{ site.resume | relative_url }}" download>Resume PDF</a></li>{% for l in site.links %}<li><a href="{{ l.url }}">{{ l.name }}</a></li>{% endfor %}</ul>
+    <ul>{% for l in site.links %}<li><a href="{{ l.url }}">{{ l.name }}</a></li>{% endfor %}</ul>
   </footer>
 </body>
 </html>

@@ -14,7 +14,7 @@ experience:
       - Built the on-chip client library, build-time code generation and USB networking, and extended the host-side hardware interface.
       - Built an inverted pendulum and wrote its ESP32-S3 firmware and swing-up and LQR controller.
   - role: Backend web developer
-    place: two private products (under NDA)
+    place: private products (under NDA)
     when: November 2026 to now
     points:
       - Build APIs, data models, background jobs and tests with Django, PostgreSQL, Celery and Redis.
