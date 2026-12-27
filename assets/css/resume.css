@@ -1,7 +1,7 @@
 @import url(fonts.css);
 @page { size: A4; margin: 9mm 14mm; }
 * { box-sizing: border-box; margin: 0; }
-body { font: 400 9.7pt/1.37 Archivo, Arial, sans-serif; color: #1c262c; background: #e6ebf0; }
+body { font: 400 9.4pt/1.33 Archivo, Arial, sans-serif; color: #1c262c; background: #e6ebf0; }
 main { max-width: 210mm; margin: 0 auto 40px; padding: 13mm 15mm; background: #fff; }
 a { color: #125aa6; text-decoration: none; }
 .bar { max-width: 210mm; margin: 0 auto; padding: 16px 0; display: flex; justify-content: space-between; font-size: 11pt; }
