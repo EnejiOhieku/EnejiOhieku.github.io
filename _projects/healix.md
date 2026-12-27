@@ -1,7 +1,7 @@
 ---
 title: "Healix"
 line: "One place for vitals, diet and emergency contacts. Fourth at Cavista Hackathon 2026."
-area: "ai"
+area: "ai web"
 when: "2026"
 rank: 17
 show: "index"

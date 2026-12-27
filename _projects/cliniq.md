@@ -1,7 +1,7 @@
 ---
 title: "CliniQ"
 line: "Connected health monitoring, built for the Lagos Impact Hackathon."
-area: "ai"
+area: "ai web"
 when: "2025"
 rank: 16
 show: "index"

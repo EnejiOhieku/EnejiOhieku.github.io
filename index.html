@@ -6,7 +6,7 @@ board: true
 <section class="hero" data-robot data-start="hello" data-after="walk" data-models="{{ '/assets/models/tarsus' | relative_url }}">
   <div class="hero-text">
     <h1>I build robots from the circuit board up</h1>
-    <p class="lead">I'm Eneji Ohieku, a mechatronics engineering student in Lagos and a core contributor to Zenbedded at <span class="keep">ros-controls</span>. This is Tarsus, my six-legged robot. Drive it, then take it apart.</p>
+    <p class="lead">I'm Eneji Ohieku, a mechatronics engineering student in Lagos and a core contributor to Zenbedded at <span class="keep">ros-controls</span>. I build web back ends too. This is Tarsus, my six-legged robot. Drive it, then take it apart.</p>
     <p class="actions"><a class="button" href="{{ '/projects/tarsus/' | relative_url }}">See how Tarsus works</a> <a class="button quiet" href="{{ site.resume | relative_url }}" download>Download resume</a></p>
   </div>
   <div class="canvas" data-canvas data-label="3D model of the Tarsus robot walking. Drag to turn it, use the arrow keys to drive it." style="--still: url('{{ '/assets/images/tarsus-robot.webp' | relative_url }}')"></div>
@@ -58,12 +58,30 @@ board: true
     </a>{% endfor %}
   </div>
 
+  <div class="web" id="web">
+    <div>
+      <h3>I build for the web too</h3>
+      <p>I write the back ends that websites and apps depend on: databases, APIs, sign-in, background jobs, tests and deployment. I mostly use Django with PostgreSQL, or C# with ASP.NET Core, and I also work on front ends in React and TypeScript.</p>
+      <p>Most of this work is private and under non-disclosure agreements, so I describe my part and leave out the products.</p>
+      <p><a class="more" href="https://github.com/EnejiOhieku/BasicAuth">See a public C# example on GitHub</a></p>
+    </div>
+    <dl>
+      <dt>Private products, Django</dt>
+      <dd>I build the APIs, data models, background jobs and automated tests for two products in development, working in small teams.</dd>
+      <dt>Cavista Technologies, C# and .NET</dt>
+      <dd>I built web APIs with ASP.NET Core and Entity Framework Core, keeping reads and writes separate (CQRS), and automated their deployment.</dd>
+      <dt>Hackathons, Django under a deadline</dt>
+      <dd>I wrote the back ends for <a href="{{ '/projects/vitalink/' | relative_url }}">Vitalink</a> (first place), <a href="{{ '/projects/healix/' | relative_url }}">Healix</a> (fourth place) and <a href="{{ '/projects/cliniq/' | relative_url }}">CliniQ</a>.</dd>
+    </dl>
+  </div>
+
   <div class="index-head">
     <h3>Everything else</h3>
     <div class="filters" role="group" aria-label="Filter projects">
       <button type="button" data-filter="all" aria-pressed="true">All</button>
       <button type="button" data-filter="robotics" aria-pressed="false">Robots</button>
       <button type="button" data-filter="embedded" aria-pressed="false">Embedded</button>
+      <button type="button" data-filter="web" aria-pressed="false">Web</button>
       <button type="button" data-filter="ai" aria-pressed="false">AI and health</button>
       <button type="button" data-filter="software" aria-pressed="false">Software and games</button>
     </div>

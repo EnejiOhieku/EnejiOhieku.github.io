@@ -1,7 +1,7 @@
 ---
 title: "Vitalink"
 line: "A wearable that sends a patient's vital signs to a doctor's dashboard. It won two hackathons in 2025."
-area: "ai"
+area: "ai web"
 when: "2025"
 rank: 3
 show: "feature"

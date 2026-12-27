@@ -2,7 +2,7 @@
 const filters = document.querySelectorAll('[data-filter]');
 for (const b of filters) b.addEventListener('click', () => {
   for (const o of filters) o.setAttribute('aria-pressed', o === b);
-  for (const li of document.querySelectorAll('[data-area]')) li.hidden = b.dataset.filter !== 'all' && li.dataset.area !== b.dataset.filter;
+  for (const li of document.querySelectorAll('[data-area]')) li.hidden = b.dataset.filter !== 'all' && !li.dataset.area.split(' ').includes(b.dataset.filter);
 });
 
 for (const a of document.querySelectorAll('[data-youtube]')) a.addEventListener('click', e => {
