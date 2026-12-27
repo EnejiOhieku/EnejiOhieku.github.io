@@ -42,7 +42,7 @@ projects:
   - name: Vitalink, remote patient monitoring
     url: enejiohieku.github.io/projects/vitalink
     points:
-      - Won first place at two hackathons in 2025, Cavista and NIGHACK. Led the Cavista team, built the Django back end, and later added an ESP32 wearable.
+      - Won first place at two hackathons in 2025, Cavista and NIGHACK. Led the Cavista team and built the Django back end. The second version added an ESP32 wearable.
   - name: Heat exchanger controller
     url: enejiohieku.github.io/projects/heat-exchanger-controller
     points:
