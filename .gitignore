@@ -2,5 +2,5 @@ _site/
 .sass-cache/
 .jekyll-cache/
 .jekyll-metadata
-_preview/
-.agents/
+node_modules/
+Gemfile.lock

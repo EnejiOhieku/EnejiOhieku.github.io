@@ -1,0 +1,14 @@
+<div class="viewer robot-viewer" data-robot data-models="{{ '/assets/models/tarsus' | relative_url }}">
+  <div class="viewer-main">
+    <div class="canvas" data-canvas data-label="3D model of the Tarsus robot. Drag to turn it, use the arrow keys to drive it." style="--still: url('{{ '/assets/images/tarsus-robot.webp' | relative_url }}')"></div>
+    <p class="part-name" data-part-name data-status>Point at or tap a part to see what it is</p>
+    {% include robot-controls.html %}
+  </div>
+  <div class="viewer-side">
+    <h3>Parts</h3>
+    <p>Choose one to find it on the robot. The colours are the ones used in the CAD.</p>
+    <ul class="picks">
+      {% for p in site.data.robot_parts %}<li><button type="button" data-kind="{{ p.kind }}" aria-pressed="false"><i style="background:{{ p.color }}"></i>{{ p.name }}<span>{{ p.count }}</span></button></li>{% endfor %}
+    </ul>
+  </div>
+</div>

@@ -1,0 +1,14 @@
+intro: The board is 86 by 68 mm with four copper layers and 167 parts. Choose a block to see what it does.
+blocks:
+  - { id: main, name: Main controller, text: "An ESP32-S3 running Zephyr. It works out all 18 joint angles, keeps the body level and can stop the robot without a network." }
+  - { id: vision, name: Vision, text: "A second ESP32-S3 reads the camera and the depth sensor on its own filtered supply, so handling video never delays a step." }
+  - { id: servo_power, name: Servo power, text: "A TPS56C215 converter turns the battery into 5.54 V at up to 12 A for the 18 servos." }
+  - { id: servo_out, name: Servo outputs, text: "Two PCA9685 drivers and 18 headers. Right legs on one side of the board, left legs on the other." }
+  - { id: battery, name: Battery and USB-C, text: "One USB-C port charges the two-cell pack through a BQ25887 and programs either controller through a switch." }
+  - { id: logic_power, name: Logic power, text: "Two TPS563200 converters: 3.3 V for the controllers and 5 V for the depth sensor." }
+  - { id: sensing, name: Balance and touch, text: "An LSM6DSO motion sensor for balance, six inputs that feel the load on each foot, and the battery voltage." }
+layers:
+  - { id: f_cu, name: Top copper, text: "Signals and parts. Every part sits on this side, so the factory can assemble the board in one pass." }
+  - { id: in1, name: Ground, text: "Solid ground with no signals routed through it, which gives the signals above a clean return path." }
+  - { id: in2, name: Power, text: "The servo supply and battery areas, wide enough for 12 A, plus a few short signals." }
+  - { id: b_cu, name: Bottom copper, text: "The rest of the signals." }

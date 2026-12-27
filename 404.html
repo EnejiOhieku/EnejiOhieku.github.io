@@ -1,32 +1,11 @@
 ---
+layout: base
+title: Page not found
 permalink: /404.html
-layout: wrapper
+sitemap: false
 ---
-
-<style type="text/css" media="screen">
-  .container {
-    min-height: 80vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 20px;
-}
-
-.container h1 {
-    font-size: 6rem;
-    margin-bottom: 1rem;
-}
-
-.container p {
-    font-size: 1.25rem;
- }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+<section class="block page">
+  <h1>This page has walked off</h1>
+  <p class="lead">The address may be old or mistyped. Every project is on the home page.</p>
+  <p class="actions"><a class="button" href="{{ '/' | relative_url }}">Go to the home page</a></p>
+</section>

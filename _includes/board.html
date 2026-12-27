@@ -1,0 +1,24 @@
+<div class="viewer board-viewer" data-board data-models="{{ '/assets/models/tarsus' | relative_url }}">
+  <div class="viewer-main">
+    <div class="canvas" data-canvas data-label="3D model of the Tarsus main board. Drag to turn it." style="--still: url('{{ '/assets/images/tarsus-board.webp' | relative_url }}')"></div>
+    <p class="part-name" data-part-name data-status>Point at or tap a part to read its name</p>
+    <div class="controls">
+      <label class="apart"><span>Separate the layers</span><input type="range" min="0" max="100" value="0" data-explode></label>
+      <div class="zoom" role="group" aria-label="Zoom">
+        <button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button>
+        <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+  </div>
+  <div class="viewer-side">
+    <h3>What each part does</h3>
+    <ul class="picks wrap">
+      {% for b in site.data.board.blocks %}<li><button type="button" data-block="{{ b.id }}" data-text="{{ b.text | escape }}" aria-pressed="false">{{ b.name }}</button></li>{% endfor %}
+    </ul>
+    <h3>Copper layers</h3>
+    <ul class="picks wrap">
+      {% for b in site.data.board.layers %}<li><button type="button" data-layer="{{ b.id }}" data-text="{{ b.text | escape }}" aria-pressed="false">{{ b.name }}</button></li>{% endfor %}
+    </ul>
+    <p class="about-pick" data-about aria-live="polite">{{ site.data.board.intro }}</p>
+  </div>
+</div>

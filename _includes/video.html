@@ -1,0 +1,6 @@
+<figure class="clip">
+  <video controls muted playsinline preload="none" poster="{{ '/assets/video/' | append: include.name | append: '.webp' | relative_url }}" width="{{ include.w | default: 1280 }}" height="{{ include.h | default: 720 }}" aria-label="{{ include.label | escape }}">
+    <source src="{{ '/assets/video/' | append: include.name | append: '.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>

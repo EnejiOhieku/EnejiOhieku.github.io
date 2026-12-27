@@ -1,251 +1,29 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
+# Site settings. Restart `jekyll serve` after changing this file.
+title: Eneji Ohieku
+description: >-
+  Eneji Ohieku builds robots from the circuit board up: electronics, firmware, control and ROS 2.
+  Drive Tarsus, a six-legged robot, in your browser and take it apart.
+url: https://enejiohieku.github.io
+email: enejiohieku@gmail.com
+resume: /assets/resume/Eneji-Ohieku-Resume.pdf
+formspree: xgonnevb        # contact form, https://formspree.io
 
-# Main Page Setup
-
-title: Eneji Ohieku's Portfolio # This is what shows up in the tab of the browser
-
-
-
-# Hero Section
-name: Ohieku Eneji Peacemaker
-headline: Roboticist • Embedded Systems Engineer • ROS Control Member • Competitive Programmer
-description: >- # dont remove this line. this will ignore all new lines until the next section
-  Roboticist and embedded systems engineer building autonomous machines from bare-metal silicon to intelligent control.
-  Self-taught since junior school with Python game development, later mastering modern C++ through textbooks and deep curiosity.
-  Member and contributor to the official ROS Control (ros-controls) organization, core contributor to Zenbedded (bridging Zephyr RTOS with ros2_control via Zenoh), and 1st-place hackathon champion (Cavista Hackathon 2025 & Codefest 2025 NIGHACK).
-  Pursuing B.Eng. in Mechatronics Engineering at LASUSTECH while competing in algorithmic problem solving (Kattis) with deep foundations in Data Structures & Algorithms (DSA).
-
-
-
-# Place your profile image in /assets/images/profile-image/folder and edit the file name
-profile_image: ./assets/images/profile-image/cavista_portrait1.jpeg
-
-
-# Link your resume
-# You can place your resume in assets/resume/{resume.pdf or add external link such as pdf saved in google drive 
-resume-url: https://drive.google.com/file/d/1DKCTlQ96W1I0QKp6nq_7ysWsZrrzSQ7H/view # or /assets/resume/resume.pdf
-
-
-# Set up external links - this will show up as small icons next to your name.
-
-external-links:    # input only your own url slug. The icons with missing entries will not appear.
-  linkedin: enejiohieku   # https://www.linkedin.com/in/{your url slug} 
-  github: enejiohieku  # https://github.com/{your url slug}
-  kattis: ohieku-eneji # https://open.kattis.com/users/{your url slug}
-  youtube: enejiohieku          # https://youtube.com/@{your url slug}  
-  x-twitter: enejiohieku  # https://x.com/{your url slug}
-  gmail: enejiohieku@gmail.com 
-  stackoverflow:       # https://stackoverflow.com/users/{your url slug}
-  medium:            # https://medium.com/@{your url slug} 
-  threads:            # https://threads.net/@{your url slug} 
-  instragram:       # https://instagram.com/{your url slug} 
-  discord:            # https://discord.com/users/{your url slug} 
-  bluesky:           # https://bsky.app/profile/{your url slug} 
-  
-
-# Skills Section - Add the list of your Skills by categories/tools. The indentation for each level needs to be precise. 
-skills:
-  - category: Programming Languages
-    tools:
-    - C++
-    - Python
-    - C#
-    - MATLAB
-    - Rust
-    - R
-    - JavaScript
-    - Dart
-  - category: AI / ML Frameworks
-    tools:
-    - TensorFlow
-    - PyTorch
-    - OpenCV
-    - Scikit-learn
-    - Keras
-  - category: Robotic Software Frameworks/Tools
-    tools:
-    - ROS2 (Robot Operating System)
-    - Gazebo
-    - URDF/SDF
-    - RViz
-  - category: Embedded Systems / Microcontrollers
-    tools:
-    - Arduino
-    - Raspberry Pi
-    - STM32
-    - ESP32
-    - FreeRTOS
-    - Zephyr RTOS
-  - category: 3D Modeling
-    tools:
-    - FreeCAD
-    - Fusion 360
-  - category: Electronics Design
-    tools:
-    - KiCad
-    - Fusion 360 Electronics
-    - EagleCAD
-  - category: Computer Graphics / User Interface Design
-    tools:
-    - Kivy/KivyMD
-    - Pygame
-    - SDL2
-    - Bootstrap
-  - category: Discrete Mathematics / Algorithmic Problem Solving
-    tools:
-    - Graph Theory
-    - Dynamic Programming
-    - Greedy Algorithms
-    - Divide and Conquer
-    - Backtracking
-    - Computational Geometry
-    - Combinatorics
-    - Number Theory
-    - Set Theory
-  - category: Tools / IDEs
-    tools:
-    - Visual Studio Code & Visual Studio
-    - JetBrains IDEs (CLion, PyCharm, etc.)
-    - Jupyter Notebook
-    - Git / GitHub
-    - Ubuntu (Debian distros)
-    - Docker
-  - category: Prototyping
-    tools:
-    - 3D Printing
-    - PCB Fabrication
-
-
-# Contact Form Setup. Setup an account and copy over the key. When someone fills out the form, it will be received in your email.
-formspree-key:   xgonnevb
-
-
-
-# Active theme (Update this to switch themes).
-colors:
-  text: "#0f172a"                 # Charcoal Slate (High readability)
-  text_muted: "#475569"           # Refined Neutral Slate
-  border: "#e2e8f0"               # Architectural hairline border
-  border_glow: "rgba(37, 99, 235, 0.15)" # Subtle accent border on hover
-  link: "#2563eb"                 # Swiss Cobalt / Technical Blue
-  highlight: "#1d4ed8"            # Deep Blue
-  background: "#f8fafc"           # Architectural light canvas / Studio paper
-  light_background: "#ffffff"     # Crisp white card surface
-  card_surface: "#ffffff"         # Crisp white card surface
-  accent: "#0f172a"               # Deep Slate accent
-  badge_bg: "#f1f5f9"             # Subtle slate badge background
-  badge_text: "#0f172a"           # High contrast badge text
-
-# Theme Presets
-dark theme:
-  text: "#f8fafc"
-  text_muted: "#94a3b8"
-  border: "rgba(255, 255, 255, 0.08)"
-  border_glow: "rgba(0, 229, 255, 0.35)"
-  link: "#00e5ff"
-  highlight: "#38bdf8"
-  background: "#05080f"
-  light_background: "#0b111e"
-  card_surface: "rgba(11, 17, 30, 0.75)"
-  accent: "#6366f1"
-  badge_bg: "rgba(0, 229, 255, 0.08)"
-  badge_text: "#38bdf8"
-
-retro theme:
-  text: "#dcfce7"
-  border: "#556b2f"
-  link: "#4ade80"
-  highlight: "#bef264"
-  background: "#060d06"
-  light_background: "#0f1f0f"
-
-basic theme:
-  text: "#1a1c20"
-  border: "#ddd"
-  link: "#4a76ee"
-  highlight: "#0c0cf2"
-  background: "#ffffff"
-  light_background: "#f3f5fb"
-  
-mint theme:
-  text: "#2c3333"
-  border: "#e0f2ef"
-  link: "#40b3a2"
-  highlight: "#2a9d8f"
-  background: "#f7fbfa"
-  light_background: "#f0f9f7"
-  
-lemon theme:
-  text: "#2d2926"
-  border: "#f7f3e3"
-  link: "#ffc94d"
-  highlight: "#ffb800"
-  background: "#fffdf5"
-  light_background: "#fff9e6"
-  
-pink theme:
-  text: "#2d2d2d"
-  border: "#f8e2e2"
-  link: "#ff8fa3"
-  highlight: "#ff4d6d"
-  background: "#fff8f8"
-  light_background: "#fff5f6"
-
-
-
-
-
-
-#########################################################################################################
-# Build settings for the site. Editing the below may cause the site to malfunction.
+links:
+  - { name: GitHub, url: "https://github.com/EnejiOhieku" }
+  - { name: LinkedIn, url: "https://www.linkedin.com/in/enejiohieku/" }
+  - { name: Kattis, url: "https://open.kattis.com/users/ohieku-eneji" }
+  - { name: YouTube, url: "https://youtube.com/@enejiohieku" }
+  - { name: X, url: "https://x.com/enejiohieku" }
 
 collections:
   projects:
     output: true
     permalink: /projects/:path/
 
+defaults:
+  - scope: { type: projects }
+    values: { layout: project }
 
 markdown: kramdown
-highlighter: rouge
-kramdown:
-  syntax_highlighter: rouge
-  syntax_highlighter_opts:
-    css_class: 'highlight'
-    span:
-      line_numbers: false
-    block:
-      line_numbers: false
-      start_line: 1
-      indent: 0
-
-plugins:
-  - jekyll-feed
-
-include:
-  - _projects
-
-
-# Exclude from processing.
-# The following items will not be processed, by default.
-# Any item listed under the `exclude:` key here will be automatically added to
-# the internal "default list".
-#
-# Excluded items can be processed by explicitly listing the directories or
-# their entries' file path in the `include:` list.
-#
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+plugins: [jekyll-feed, jekyll-redirect-from, jekyll-sitemap]
+exclude: [viewer, tools, README.md, LICENSE, Gemfile, Gemfile.lock, vendor, node_modules]
