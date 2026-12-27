@@ -10,7 +10,7 @@ repo: "https://github.com/ros-controls/zenbedded"
 link: {"name": "Read the documentation", "url": "https://control.ros.org/rolling/doc/zephyr-zenoh-integration/doc/index.html"}
 image: "/assets/projects/zenbedded.webp"
 show_image: false
-redirect_from: ["/projects/rotary_inverted_pendulum/", "/projects/rotary_inverted_pendulum/index/", "/projects/zenbedded/index/"]
+redirect_from: ["/projects/zenbedded/index/"]
 ---
 Zenbedded is an open source project of the ros-controls organisation, the people behind ros2_control. Normally a microcontroller needs a helper program on the computer before ROS 2 can talk to it. Zenbedded removes that step: the chip speaks Zenoh, the same protocol ROS 2 can use, so it shows up as ordinary robot hardware.
 
@@ -28,11 +28,9 @@ I committed its first code in June 2026 and have made 31 commits since, more tha
 
 ## The pendulum that balances itself
 
-The main demo is a rotary inverted pendulum: a motor turns an arm sideways to keep a loose rod standing on its end. An ESP32-S3 reads the angle and drives the stepper motor. The controller runs on the computer inside ros2_control.
+The main demo swings a loose rod upright and keeps it standing. I built the rig, and wrote the firmware for both tiers and the controller. Christoph Fröhlich of ros-controls ran it on their own hardware and wrote: "Tested on the hardware, it works great!"
 
-I wrote the firmware for both tiers and the controller. It swings the rod up by pumping energy into it, then hands over to a full-state LQR controller that holds it upright. The demo can also run without any hardware.
-
-The rig's mechanical design and 3D model come from [Henrique Ferrolho's open source pendulum](https://github.com/ferrolho/rotary-inverted-pendulum).
+[See how the pendulum works](/projects/inverted-pendulum/)
 
 ## Some of my pull requests
 

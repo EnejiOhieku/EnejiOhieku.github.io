@@ -6,7 +6,7 @@ when: "2026"
 rank: 6
 show: "index"
 stack: ["C", "Zephyr RTOS", "Pico-ROS", "Zenoh", "RP2040", "RP2350", "ESP32-S3"]
-mark: "Pico"
+mark: "LED on<br>LED off<br>LED on"
 repo: "https://github.com/EnejiOhieku/loco-pico"
 redirect_from: ["/projects/loco-pico/index/"]
 ---
