@@ -17,7 +17,7 @@ It won first place twice in 2025, each time with a new version.
 
 ## Cavista Technologies Hackathon: first place, ₦2,000,000
 
-I led Team Stark Underflow: Chidi Moses Ituma, Joshua Ituma Onyeka, Emmanuel Iseoluwa Makanjuola and me. I designed the Django backend that takes in the readings and sorts patients by urgency. The video shows this version.
+Team Stark Underflow was Chidi Moses Ituma, Joshua Ituma Onyeka, Emmanuel Iseoluwa Makanjuola and me. I designed the Django backend that takes in the readings and sorts patients by urgency. The video shows this version.
 
 ## CodeFest Nigeria NIGHACK: first place
 
